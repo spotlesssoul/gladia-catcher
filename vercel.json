@@ -1,0 +1,1 @@
+{"rewrites": [{"source": "/audio", "destination": "/api/audio"}, {"source": "/audio2", "destination": "/api/audio2"}, {"source": "/redirect-audio", "destination": "/api/redirect-audio"}, {"source": "/callback", "destination": "/api/callback"}, {"source": "/callback2", "destination": "/api/callback2"}, {"source": "/callback-redirect", "destination": "/api/callback-redirect"}]}
